@@ -142,3 +142,15 @@ cv2.destroyAllWindows()
 3. Extreme Latency: Deep learning models bottleneck on VM CPUs. Mitigated by lowering camera stream resolution, forcing OpenCV buffer size to 1 (cv2.CAP_PROP_BUFFERSIZE, 1), and implementing a modulus frame-skipping loop.
 
 NOTE: IF YOUR USING MY CODE, PLEASE MAKE SURE THAT THE INDENDATION IS CORRECT. I ADJUSTED THE INDENDATION AS THE CODES DIDNT SHOW UP PROPERLY WHILE TRANSFERRING HERE. THANK YOU!
+
+### MAKE SURE YOUR FILES LOOK LIKE THIS WHILE CREATING:
+<img width="730" height="439" alt="image" src="https://github.com/user-attachments/assets/7149a570-4a1b-4407-a3c6-8e49474c9b45" />
+<img width="207" height="101" alt="image" src="https://github.com/user-attachments/assets/50ad00b7-82de-4d22-adb5-2f4219045cbe" />
+In the 2nd image i have created the tripwire program induvidually, you can even push it inside the folder of obj_det and run it.
+
+### Use the below code to push the tripwire files also into the obj_det folder (in a fun way instead of dragging and dropping)
+mv tripwire.py yolov8s.pt object_det/
+<img width="1841" height="817" alt="image" src="https://github.com/user-attachments/assets/d2ee75b1-73e0-4160-ab50-cc5feeef4bb9" />
+
+
+
