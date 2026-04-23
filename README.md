@@ -1,0 +1,2 @@
+# YOLOv8-Object-Detection-Virtual-Tripwire-VirtualBox-Environment-
+This repository contains a foundational Computer Vision project built on Ubuntu. It demonstrates real-time object detection using Ultralytics YOLOv8 and OpenCV.  To bypass VirtualBox's strict USB hardware restrictions and driver issues, this project uses a local Wi-Fi network stream via an Android device as the primary camera feed.
